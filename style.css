@@ -1,0 +1,9 @@
+:root { color-scheme: dark; }
+body { margin: 0; background: #05060f; color: #f0f5ff; font: 18px/1.6 -apple-system, system-ui, sans-serif; }
+main { max-width: 640px; margin: 0 auto; padding: 64px 24px 96px; }
+h1 { font-size: 40px; line-height: 1.1; margin: 0 0 24px; }
+h2 { font-size: 22px; margin: 40px 0 8px; color: #62e6ff; }
+p { margin: 0 0 16px; }
+a { color: #62e6ff; }
+a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+footer { margin-top: 64px; color: #aebbdc; font-size: 16px; }
